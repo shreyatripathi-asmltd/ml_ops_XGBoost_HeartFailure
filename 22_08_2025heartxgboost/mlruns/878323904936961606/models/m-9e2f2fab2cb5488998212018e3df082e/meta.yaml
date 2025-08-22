@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/ASM9016/Projects/XGBoost_Heart_Failure/mlartifacts/models/m-9e2f2fab2cb5488998212018e3df082e/artifacts
+creation_timestamp: 1755845635298
+experiment_id: '878323904936961606'
+last_updated_timestamp: 1755845648331
+model_id: m-9e2f2fab2cb5488998212018e3df082e
+model_type: ''
+name: model
+source_run_id: 9da14cbbb10d44948d9c8f5f229542c3
+status: 2
+status_message: null

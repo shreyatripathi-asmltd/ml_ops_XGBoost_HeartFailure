@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/ASM9016/Projects/XGBoost_Heart_Failure/mlartifacts/2374b8d16ebf4d8c9d8a491aa8e90035/artifacts
+end_time: 1755851616939
+entry_point_name: ''
+experiment_id: '878323904936961606'
+lifecycle_stage: active
+run_id: 2374b8d16ebf4d8c9d8a491aa8e90035
+run_name: xgb-train-with-metrics-and-save-current
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755848213919
+status: 3
+tags: []
+user_id: ASM9016
